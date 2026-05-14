@@ -1,0 +1,4 @@
+part of 'deliverables_details_bloc.dart';
+
+@immutable
+sealed class DelivrablesDetailsEvent {}

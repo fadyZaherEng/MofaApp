@@ -1,0 +1,18 @@
+flavors:
+  development:
+    app:
+      name: "Mofa Development"
+
+    android:
+      applicationId: "com.sprinteye.mofa.app.development"
+    ios:
+      bundleId: "com.sprinteye.mofa.app.development"
+
+  production:
+    app:
+      name: "Mofa"
+
+    android:
+      applicationId: "com.sprinteye.mofa.app"
+    ios:
+      bundleId: "com.sprinteye.mofa.app"
